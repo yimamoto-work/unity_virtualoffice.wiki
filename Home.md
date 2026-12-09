@@ -68,6 +68,8 @@ git status --short
 4. Unity EditorのConsoleを開き、赤いコンパイルエラーがないことを確認します。初回処理中は完了を待ってから判断してください。
 5. 演習用にVS Codeで同じリポジトリのルートフォルダーを開きます。
 
+<img width="1266" height="452" alt="image_20261209_01" src="https://github.com/user-attachments/assets/63399a66-e7d2-4efe-9a56-e2642e4b07c2" />
+
 安定版Sceneを見学する場合は、`Assets/VirtualOffice/Scenes/OfficeOnlineFinalCandidate.unity`を開いてPlayできます。
 
 ## 6. Workshop開始前の最終確認
